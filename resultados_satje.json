@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-28T23:04:51.417Z",
+  "actualizado": "2026-12-29T20:32:21.633Z",
   "resultados": [
     {
       "numeroCausa": "17230-2024-04819",
       "ok": false,
-      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByText(/Búsqueda avanzada/i).first() to be visible\n    - waiting for \"https://procesosjudiciales.funcionjudicial.gob.ec/busqueda\" navigation to finish...\n    - navigated to \"https://procesosjudiciales.funcionjudicial.gob.ec/busqueda\"\n",
-      "fechaRevision": "2026-12-28T23:04:51.417Z"
+      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://procesosjudiciales.funcionjudicial.gob.ec/busqueda\", waiting until \"networkidle\"\n",
+      "fechaRevision": "2026-12-29T20:32:21.633Z"
     }
   ]
 }
